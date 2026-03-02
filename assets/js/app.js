@@ -1,26 +1,26 @@
 // Product Data Array (Mapped to User's Uploaded Images)
 const products = [
-    { id: 1, name: 'شاندار سفید سویٹر', price: 3500, category: 'سویٹر', image: 'sweter 1 jpg.jpeg' },
-    { id: 2, name: 'ماڈرن ڈیزائنر سویٹر', price: 3800, category: 'سویٹر', image: 'sweter 2 jpg.jpeg' },
-    { id: 3, name: 'خوبصورت ملٹی کلر سویٹر', price: 4000, category: 'سویٹر', image: 'sweter 3 jpg.jpeg' },
-    { id: 4, name: 'نرم و ملائم کروشیہ سویٹر', price: 3600, category: 'سویٹر', image: 'sweter 4 jpg.jpeg' },
-    { id: 5, name: 'پریمیم ہینڈ میڈ سویٹر', price: 4200, category: 'سویٹر', image: 'sweter 5 jpg.jpeg' },
-    { id: 6, name: 'کیوٹ بیبی سویٹر', price: 3400, category: 'سویٹر', image: 'sweter 6 jpg.jpeg' },
-    { id: 7, name: 'سٹائلش پنک سویٹر', price: 3500, category: 'سویٹر', image: 'sweter 7 jpg.jpeg' },
-    { id: 8, name: 'جدید کروشیہ سویٹر', price: 3900, category: 'سویٹر', image: 'sweter 8 jpg.jpeg' },
-    { id: 9, name: 'کلاسک ونٹر سویٹر', price: 3700, category: 'سویٹر', image: 'sweter jpg.jpeg' },
-    { id: 10, name: 'خوبصورت کروشیہ ٹوپی', price: 1200, category: 'ٹوپیاں', image: 'topi 1 jpg.jpeg' },
-    { id: 11, name: 'نرم کروشیہ جوتے', price: 800, category: 'جوتے', image: 'shose 1 jpg.jpeg' },
-    { id: 12, name: 'آرام دہ ونٹر جوتے', price: 850, category: 'جوتے', image: 'shose 2 jpg.jpeg' },
-    { id: 13, name: 'خوبصورت بچوں کے جوتے', price: 900, category: 'جوتے', image: 'shose 3 jpg.jpeg' },
-    { id: 14, name: 'پریمیم کروشیہ جوتے', price: 750, category: 'جوتے', image: 'shose 4 jpg.jpeg' },
-    { id: 15, name: 'سٹائلش ہینڈ میڈ جوتے', price: 700, category: 'جوتے', image: 'shose 5 jpg.jpeg' },
-    { id: 16, name: 'ڈیزائنر کروشیہ پرس', price: 2500, category: 'پرس', image: 'pars jpg.jpeg' },
-    { id: 17, name: 'خوبصورت ہینڈ بیگ', price: 2800, category: 'پرس', image: 'pars 2 jpg.jpeg' },
-    { id: 18, name: 'سٹائلش ہینڈ کلچ', price: 2600, category: 'پرس', image: 'pars 3 jpg.jpeg' },
-    { id: 19, name: 'کلاسک موبائل کور', price: 600, category: 'موبائل کور', image: 'mobile cover jpg.jpeg' },
-    { id: 20, name: 'جامنی کروشیہ کور', price: 650, category: 'موبائل کور', image: 'mobile cover 1 jpg.jpeg' },
-    { id: 21, name: 'سٹائلش موبائل ہولڈر', price: 700, category: 'موبائل کور', image: 'mobile cover 2 jpg.jpeg' }
+    { id: 1, name: 'سفید اور جامنی سوٹ (اسٹائل 1)', price: 3500, category: 'سویٹر', image: 'sweter 1 jpg.jpeg' },
+    { id: 2, name: 'سفید اور جامنی سوٹ (اسٹائل 2)', price: 3800, category: 'سویٹر', image: 'sweter 2 jpg.jpeg' },
+    { id: 3, name: 'سفید اور جامنی سوٹ (اسٹائل 3)', price: 4000, category: 'سویٹر', image: 'sweter 3 jpg.jpeg' },
+    { id: 4, name: 'سفید اور جامنی سوٹ (اسٹائل 4)', price: 3600, category: 'سویٹر', image: 'sweter 4 jpg.jpeg' },
+    { id: 5, name: 'سفید اور جامنی سوٹ (اسٹائل 5)', price: 4200, category: 'سویٹر', image: 'sweter 5 jpg.jpeg' },
+    { id: 6, name: 'براؤن کروشیہ واسکٹ', price: 3400, category: 'سویٹر', image: 'sweter 6 jpg.jpeg' },
+    { id: 7, name: 'نیلا اور میرون دھاری دار سوٹ', price: 3500, category: 'سویٹر', image: 'sweter 7 jpg.jpeg' },
+    { id: 8, name: 'سرخ اور نیلا دھاری دار سویٹر', price: 3900, category: 'سویٹر', image: 'sweter 8 jpg.jpeg' },
+    { id: 9, name: 'پنک اور سفید دھاری دار سوٹ', price: 3700, category: 'سویٹر', image: 'sweter jpg.jpeg' },
+    { id: 10, name: 'سفید اور جامنی ٹوپی', price: 1200, category: 'ٹوپیاں', image: 'topi 1 jpg.jpeg' },
+    { id: 11, name: 'جامنی اور سفید جوتے', price: 800, category: 'جوتے', image: 'shose 1 jpg.jpeg' },
+    { id: 12, name: 'پنک اور سفید جوتے (اسٹائل 1)', price: 850, category: 'جوتے', image: 'shose 2 jpg.jpeg' },
+    { id: 13, name: 'پنک اور سفید جوتے (اسٹائل 2)', price: 900, category: 'جوتے', image: 'shose 3 jpg.jpeg' },
+    { id: 14, name: 'براؤن اور سفید جوتے', price: 750, category: 'جوتے', image: 'shose 4 jpg.jpeg' },
+    { id: 15, name: 'سفید اور پنک جوتے', price: 700, category: 'جوتے', image: 'shose 5 jpg.jpeg' },
+    { id: 16, name: 'نیلا اور سفید پرس (سرخ پھول)', price: 2500, category: 'پرس', image: 'pars jpg.jpeg' },
+    { id: 17, name: 'سیاہ اور سفید پرس', price: 2800, category: 'پرس', image: 'pars 2 jpg.jpeg' },
+    { id: 18, name: 'براؤن پرس (سفید پھول)', price: 2600, category: 'پرس', image: 'pars 3 jpg.jpeg' },
+    { id: 19, name: 'ملٹی کلر دھاری دار کور', price: 600, category: 'موبائل کور', image: 'mobile cover jpg.jpeg' },
+    { id: 20, name: 'لائٹ بلیو موبائل کور', price: 650, category: 'موبائل کور', image: 'mobile cover 1 jpg.jpeg' },
+    { id: 21, name: 'پنک اسٹرابیری موبائل کور', price: 700, category: 'موبائل کور', image: 'mobile cover 2 jpg.jpeg' }
 ];
 
 // Cart State
@@ -42,6 +42,9 @@ const checkoutModal = document.getElementById('checkout-modal');
 const closeModal = document.getElementById('close-modal');
 const checkoutForm = document.getElementById('checkout-form');
 
+const themeToggle = document.getElementById('theme-toggle');
+const searchInput = document.getElementById('search-input');
+
 const mainContainer = document.querySelector('header').nextElementSibling.nextElementSibling; // main
 const headerContainer = document.querySelector('header');
 const heroContainer = document.querySelector('.hero');
@@ -54,15 +57,38 @@ const btnBackHome = document.getElementById('btn-back-home');
 document.addEventListener('DOMContentLoaded', () => {
     renderProducts('all');
     updateCartUI();
+
+    // Check for saved theme
+    if (localStorage.getItem('dark-theme') === 'true') {
+        document.body.classList.add('dark-theme');
+        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+    }
+});
+
+// Theme Toggle Logic
+themeToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark-theme');
+    const isDark = document.body.classList.contains('dark-theme');
+    localStorage.setItem('dark-theme', isDark);
+
+    if (isDark) {
+        themeToggle.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+        themeToggle.innerHTML = '<i class="fas fa-moon"></i>';
+    }
 });
 
 // Render Products
-function renderProducts(category) {
+function renderProducts(category, searchTerm = '') {
     productsGrid.innerHTML = '';
 
-    const filteredProducts = category === 'all'
+    let filteredProducts = category === 'all'
         ? products
         : products.filter(p => p.category === category);
+
+    if (searchTerm) {
+        filteredProducts = filteredProducts.filter(p => p.name.includes(searchTerm));
+    }
 
     if (filteredProducts.length === 0) {
         productsGrid.innerHTML = '<p style="text-align:center; width:100%; grid-column:1/-1;">اس کیٹیگری میں فی الحال کوئی پروڈکٹ نہیں ہے۔</p>';
@@ -90,12 +116,20 @@ function renderProducts(category) {
 }
 
 // Filtering
+let currentCategory = 'all';
+
 filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
         filterBtns.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
-        renderProducts(btn.dataset.filter);
+        currentCategory = btn.dataset.filter;
+        renderProducts(currentCategory, searchInput.value);
     });
+});
+
+// Search functionality
+searchInput.addEventListener('input', (e) => {
+    renderProducts(currentCategory, e.target.value);
 });
 
 // Cart Functions
